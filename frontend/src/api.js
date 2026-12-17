@@ -1,4 +1,4 @@
-const API = "http://127.0.0.1:8000/api";
+const API = "https://tech-elders.onrender.com/api";
 export async function request(path, options = {}) {
   const token = localStorage.getItem("te_token");
   const response = await fetch(`${API}${path}`, {
